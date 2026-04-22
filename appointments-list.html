@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvoDoc | Appointments List</title>
+    <link rel="stylesheet" href="../../shared/css/common.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="sidebar-placeholder"></div>
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <h1>Appointments Registry</h1>
+                    <p class="text-muted">Manage and track all patient visits</p>
+                </div>
+                <a href="appointment.html" class="btn btn-primary">+ New Appointment</a>
+            </header>
+
+            <div class="filters-card card mt-2">
+                <div class="filter-group">
+                    <input type="text" id="appt-search" placeholder="Search patient name..." class="filter-input">
+                    <select id="filter-doctor" class="filter-input">
+                        <option value="">All Doctors</option>
+                        <option value="D-001">Dr. Jane Smith</option>
+                        <option value="D-002">Dr. Mark Wilson</option>
+                    </select>
+                    <select id="filter-status" class="filter-input">
+                        <option value="">All Statuses</option>
+                        <option value="Scheduled">Scheduled</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Patient</th>
+                            <th>Doctor</th>
+                            <th>Date & Time</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="appointments-tbody">
+                        <!-- Populated by JS -->
+                        <tr>
+                            <td colspan="5" class="text-center">Loading appointments...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

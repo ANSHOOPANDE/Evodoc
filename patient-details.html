@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvoDoc | Patient Details</title>
+    <link rel="stylesheet" href="../../shared/css/common.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="sidebar-placeholder"></div>
+        
+        <div class="content-wrapper" style="flex: 1; display: flex; flex-direction: column;">
+            <div id="navbar-placeholder"></div>
+            <main class="main-content">
+                <header class="page-header">
+                    <div>
+                        <h1 id="patient-name">Loading Patient...</h1>
+                        <p class="text-muted" id="patient-id-display"></p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="window.history.back()">Back</button>
+                </header>
+
+                <div class="grid-2 mt-2">
+                    <div class="card">
+                        <section class="patient-section">
+                            <h3 class="section-title">Personal Details</h3>
+                            <ul class="details-list" id="personal-details">
+                                <!-- Populated by JS -->
+                            </ul>
+                        </section>
+                    </div>
+
+                    <div class="card">
+                        <section class="patient-section">
+                            <h3 class="section-title">Medical History</h3>
+                            <div id="medical-info">
+                                <!-- Populated by JS -->
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <div class="card mt-2">
+                    <h3 class="section-title">Clinical Visit Notes</h3>
+                    <div id="visit-notes" class="notes-container">
+                        <!-- Populated by JS -->
+                    </div>
+                    <form id="add-note-form" class="mt-2">
+                        <textarea id="new-note" class="filter-input" style="width: 100%; min-height: 80px;" placeholder="Add a new clinical note..."></textarea>
+                        <button type="submit" class="btn btn-primary mt-1">Add Note</button>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

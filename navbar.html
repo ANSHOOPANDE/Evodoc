@@ -1,0 +1,60 @@
+<nav class="navbar">
+    <div class="navbar-brand">
+        <a href="/">
+            <span class="brand-logo">🩺</span>
+            <span class="brand-name">EvoDoc</span>
+        </a>
+    </div>
+    <div class="navbar-actions">
+        <div class="user-profile">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="User Avatar" class="avatar">
+            <span class="user-name">Dr. Jane Smith</span>
+        </div>
+        <button class="btn btn-icon">🔔</button>
+    </div>
+</nav>
+
+<style>
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    height: 70px;
+}
+
+.navbar-brand a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--primary-light);
+}
+
+.user-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+</style>

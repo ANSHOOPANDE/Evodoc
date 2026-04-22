@@ -1,0 +1,60 @@
+<aside class="sidebar">
+    <div class="sidebar-nav">
+        <a href="#" class="sidebar-item" id="nav-dashboard">
+            <span class="icon">📊</span>
+            <span class="label">Dashboard</span>
+        </a>
+        <a href="#" class="sidebar-item" id="nav-appointments">
+            <span class="icon">📅</span>
+            <span class="label">Appointments</span>
+        </a>
+        <a href="#" class="sidebar-item" id="nav-intake">
+            <span class="icon">✍️</span>
+            <span class="label">Patient Intake</span>
+        </a>
+        <a href="#" class="sidebar-item" id="nav-patients">
+            <span class="icon">👥</span>
+            <span class="label">Patients List</span>
+        </a>
+        <a href="/" class="sidebar-item mt-auto" style="margin-top: auto; border-top: 1px solid var(--border); padding-top: 1rem;">
+            <span class="icon">🚪</span>
+            <span class="label">Logout Portals</span>
+        </a>
+    </div>
+</aside>
+
+<style>
+.sidebar {
+    width: 260px;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1rem;
+    border-radius: var(--radius);
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.sidebar-item:hover {
+    background: var(--background);
+    color: var(--primary);
+}
+
+.sidebar-item.active {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.sidebar-item .icon {
+    font-size: 1.25rem;
+}
+</style>
